@@ -1,0 +1,10 @@
+flowchart LR
+ subgraph 输入处理
+   A([开始]) --> B[读取中文消息]
+   B -.-> C{格式正确?}
+ end
+ subgraph 输出处理
+   D[执行映射] ==> E((结束))
+ end
+ C -->|通过| D
+ C -->|失败| B
