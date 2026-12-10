@@ -1,6 +1,6 @@
-# Visio Mermaid Add-in
+# Visio Mermaid Flow
 
-免费、离线的 Microsoft Visio 桌面加载项：在顶部 **Mermaid** 选项卡粘贴流程图代码，生成可编辑节点和动态连接线。
+离线的 Microsoft Visio 桌面加载项：在顶部 **Mermaid** 选项卡粘贴流程图代码，生成可编辑节点和动态连接线。
 
 ![子图示例](examples/preview.png)
 
