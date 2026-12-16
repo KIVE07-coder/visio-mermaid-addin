@@ -1,0 +1,23 @@
+name: Feature request / 改进建议
+description: Describe your workflow and a proposed improvement / 使用场景与改进建议
+title: "[Feature]: "
+body:
+  - type: markdown
+    attributes:
+      value: "Do not include confidential diagrams or personal data. 请勿提供敏感图纸或个人信息。"
+  - type: textarea
+    id: problem
+    attributes:
+      label: Workflow and problem / 场景与问题
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed behavior / 期望行为
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives and redacted example / 替代方案与脱敏示例

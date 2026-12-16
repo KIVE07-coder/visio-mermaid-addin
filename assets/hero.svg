@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+<title id="title">Visio Mermaid Flow</title><desc id="desc">Conceptual illustration: Mermaid code becomes editable Visio shapes. Not a software screenshot.</desc>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#4386C6"/></marker></defs>
+<rect width="1200" height="630" fill="#fff"/><rect width="1200" height="190" fill="#101C32"/>
+<g font-family="Segoe UI,Microsoft YaHei,sans-serif"><text x="52" y="80" fill="white" font-size="43" font-weight="700">Visio Mermaid Flow</text><text x="52" y="130" fill="#8DD8F2" font-size="27">Paste Mermaid. Get Editable Visio Diagrams.</text>
+<text x="52" y="226" fill="#334155" font-size="22">粘贴 Mermaid 代码，生成可自由编辑的 Visio 原生流程图。</text>
+<rect x="52" y="264" width="414" height="230" rx="12" fill="#101C32"/><text x="74" y="302" fill="#8DD8F2" font-size="17">MERMAID INPUT</text>
+<g fill="#F1F5F9" font-family="Consolas,monospace" font-size="19"><text x="74" y="344">flowchart TD</text><text x="74" y="382">  A[Start] --&gt; B{Valid?}</text><text x="74" y="420">  B --&gt;|Yes| C[Continue]</text><text x="74" y="458">  B --&gt;|No| A</text></g>
+<path d="M498 374H610" stroke="#4386C6" stroke-width="5" marker-end="url(#arrow)"/><text x="502" y="416" fill="#334155" font-size="15">CONVERT</text>
+<rect x="655" y="264" width="493" height="230" rx="12" fill="#F1F5F9"/><text x="676" y="302" fill="#334155" font-size="17">NATIVE SHAPES · CONCEPT ILLUSTRATION</text>
+<g fill="#fff" stroke="#4386C6" stroke-width="2"><rect x="683" y="356" width="111" height="52" rx="6"/><path d="M902 340L958 382L902 424L846 382Z"/><rect x="1009" y="356" width="114" height="52" rx="6"/><path d="M794 382H842M958 382H1005" fill="none" marker-end="url(#arrow)"/><path d="M902 424V458H738V412" fill="none" marker-end="url(#arrow)"/></g>
+<g fill="#334155" text-anchor="middle" font-size="19"><text x="738" y="389">Start</text><text x="902" y="389">Valid?</text><text x="1066" y="389">Continue</text></g><text x="971" y="369" fill="#334155" font-size="13">Yes</text><text x="912" y="450" fill="#334155" font-size="13">No</text>
+<g fill="#101C32" font-size="20" font-weight="600"><text x="52" y="554">Offline</text><text x="295" y="554">Native Shapes</text><text x="625" y="554">Dynamic Connectors</text></g>
+<path d="M52 572H1148" stroke="#8DD8F2" stroke-width="2"/><text x="52" y="606" fill="#64748B" font-size="15">Flowchart code in. Editable Visio objects out. Source preserved in the page.</text></g></svg>

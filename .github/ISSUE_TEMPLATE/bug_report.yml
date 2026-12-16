@@ -1,0 +1,58 @@
+name: Bug report / 错误反馈
+description: Report an installation or conversion problem / 安装或生图问题
+title: "[Bug]: "
+body:
+  - type: markdown
+    attributes:
+      value: "Remove confidential code, tokens, private paths and personal data from input, screenshots and logs before submitting. 提交前删除敏感代码、令牌、私人路径与个人信息。"
+  - type: input
+    id: version
+    attributes:
+      label: Add-in version / 插件版本
+      placeholder: v1.0.0
+    validations:
+      required: true
+  - type: input
+    id: windows
+    attributes:
+      label: Windows version / Windows 版本
+    validations:
+      required: true
+  - type: input
+    id: visio
+    attributes:
+      label: Visio edition, build and bitness / Visio 版本、构建与位数
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce / 复现步骤
+    validations:
+      required: true
+  - type: textarea
+    id: mermaid
+    attributes:
+      label: Minimal redacted Mermaid input / 脱敏最小输入
+      render: text
+      description: For installation-only problems, enter N/A. 安装问题可填不适用。
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual result / 实际结果
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected result / 预期结果
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Redacted error log / 已脱敏错误日志
+      description: Paste relevant work/plugin.log lines, or state unavailable. 只贴相关行，不要上传整个工作目录。
+      render: text
